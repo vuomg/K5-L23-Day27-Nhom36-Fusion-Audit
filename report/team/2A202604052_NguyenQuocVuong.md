@@ -1,6 +1,6 @@
 # Báo cáo cá nhân — Nguyễn Quốc Vương (2A202604052)
 
-File phụ trách: `track_health_01..04.csv`, `flags_01..04.csv`, `flags_holdout.csv`.
+File phụ trách: `ket-qua/track_health_01.csv`, `ket-qua/track_health_02.csv`, `ket-qua/track_health_03.csv`, `ket-qua/track_health_04.csv`, `ket-qua/flags_01.csv`, `ket-qua/flags_02.csv`, `ket-qua/flags_03.csv`, `ket-qua/flags_04.csv`, `ket-qua/flags_holdout.csv`, `ket-qua/tinh-nang/duyet_co.py`.
 
 ## 1. Thông tin thành viên
 

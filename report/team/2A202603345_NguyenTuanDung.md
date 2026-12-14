@@ -1,13 +1,13 @@
 # Báo cáo cá nhân — Nguyễn Tuấn Dũng (2A202603345)
 
-File phụ trách: `ket-qua/thresholds.yaml`.
+File phụ trách: `ket-qua/qc6.csv`, `ket-qua/decision.md`.
 
 ## 1. Thông tin thành viên
 
 - Họ tên: Nguyễn Tuấn Dũng
 - MSSV: 2A202603345
 - Email: không cung cấp
-- Bí danh & vai trò trong nhóm: P1 · Trưởng guideline
+- Bí danh & vai trò trong nhóm: P4 · Trưởng QC
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
 

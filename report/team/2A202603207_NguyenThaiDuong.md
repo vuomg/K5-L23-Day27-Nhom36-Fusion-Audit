@@ -1,6 +1,6 @@
 # Báo cáo cá nhân — Nguyễn Thái Dương (2A202603207)
 
-File phụ trách: `audit_log.csv`, `check_report.md`.
+File phụ trách: `ket-qua/audit_log.csv`, `ket-qua/check_report.md`.
 
 ## 1. Thông tin thành viên
 

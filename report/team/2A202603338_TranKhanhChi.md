@@ -1,13 +1,13 @@
 # Báo cáo cá nhân — Trần Khánh Chi (2A202603338)
 
-File phụ trách: `qc6.csv`, `decision.md`.
+File phụ trách: `TEAM.md`, `PHAN_CONG.md`, `ket-qua/present.pdf`, `report/team/group_report.md`.
 
 ## 1. Thông tin thành viên
 
 - Họ tên: Trần Khánh Chi
 - MSSV: 2A202603338
 - Email: không cung cấp
-- Bí danh & vai trò trong nhóm: P4 · Trưởng QC
+- Bí danh & vai trò trong nhóm: P5 · Điều phối
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
 
