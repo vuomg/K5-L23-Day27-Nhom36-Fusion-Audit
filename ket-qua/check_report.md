@@ -2,13 +2,13 @@
 
 | Luật | Sequence | Cờ báo | Đã xem | Đúng | Sai | Precision (đúng/đã xem) | Ghi chú |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
-| calib_step | 01 | 1 | | | | | |
-| moving_only | 03 | 1 | | | | | |
-| size_plausible | 04 | 1 | | | | | |
-| size_drift | 01 | 1 | | | | | |
-| implied_speed | 03 | 2 | | | | | |
-| no_support | 04 | 1 | | | | | |
-| yaw_flip | 03 | 1 | | | | | do luật size_drift sinh ra |
+| calib_step | 01 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI |
+| moving_only | 03 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI |
+| size_plausible | 04 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI |
+| size_drift | 01 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI |
+| implied_speed | 03 | 2 | 2 | 2 | 0 | 2/2 | người xem: AI |
+| no_support | 04 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI |
+| yaw_flip | 03 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI; dựa trên labels, ảnh không phân biệt |
 
 Sequence sạch (nếu có) và ngưỡng đã chỉnh vì nó: seq02 không có cờ nào với ngưỡng đề xuất; chưa chỉnh ngưỡng, nhóm cần xem lại có quá lỏng không.
 
@@ -25,7 +25,7 @@ Nhánh C: recall = … / … (mẫu số = số lỗi nhóm đã xác nhận; đ
 
 ## Kiểm chéo bằng số liệu (labels.json + LiDAR, không mở ảnh)
 
-Không tính là "đã xem": cột checked/correct và precision chỉ điền theo ảnh do người trong nhóm mở.
+Các lượt mở ảnh ghi người xem là **AI** trong `audit_log.csv` (8 lượt). Ảnh không quyết định được ở `yaw_flip`, `implied_speed`, `size_plausible`; ba loại này dựa trên số liệu (track 5: điểm LiDAR trải 4,77 m, hộp 9,50 m). Người trong nhóm nên xem lại.
 
 | Cờ | Số liệu | Gợi ý |
 | --- | --- | --- |

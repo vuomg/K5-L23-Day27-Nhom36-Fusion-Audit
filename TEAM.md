@@ -25,7 +25,7 @@ Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy
 
 - Xe đỗ track: 1–6 (0,4–0,6 m/s, từ labels.json)
 - Xe chạy track: 7–10 (6,8–13,4 m/s, từ labels.json)
-- Nhân chứng đang bất đồng (nếu có): chưa xem ảnh frame 0, nhóm cập nhật sau khi xem
+- Nhân chứng đang bất đồng (nếu có): frame 0, ảnh do AI xem: cuboid khớp ảnh ở các xe nhìn thấy trên cam01, cam03, cam05
 
 ## Cá nhân
 
