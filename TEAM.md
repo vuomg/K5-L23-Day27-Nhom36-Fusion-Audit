@@ -23,9 +23,9 @@ Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: 1–6 (0,4–0,6 m/s, từ labels.json)
+- Xe chạy track: 7–10 (6,8–13,4 m/s, từ labels.json)
+- Nhân chứng đang bất đồng (nếu có): chưa xem ảnh frame 0, nhóm cập nhật sau khi xem
 
 ## Cá nhân
 
