@@ -22,3 +22,15 @@ Phân biệt đồng bộ và calibration (trung vị px, từ script, chưa xá
 | 03 · cam05 | 10–19 | 2,1 | 5,0 | khoảng cách giảm, dưới ngưỡng 6 px |
 
 Nhánh C: recall = … / … (mẫu số = số lỗi nhóm đã xác nhận; đây là ước lượng).
+
+## Kiểm chéo bằng số liệu (labels.json + LiDAR, không mở ảnh)
+
+Không tính là "đã xem": cột checked/correct và precision chỉ điền theo ảnh do người trong nhóm mở.
+
+| Cờ | Số liệu | Gợi ý |
+| --- | --- | --- |
+| seq01 track 3, `size_drift` | dài 4,35 m đến frame 9, thành 5,44 m từ frame 10; vị trí đứng yên, số điểm LiDAR không đổi nhiều (352–393) | nhãn đổi kích thước (LBL) |
+| seq03 track 2, `yaw_flip` | xe đỗ, yaw -180° thành 0° ở frame 6–9 rồi trở lại; vị trí và số điểm giữ nguyên | nhãn lật hướng (LBL) |
+| seq03 track 4 và 6, `implied_speed` | frame 12 hai track đổi chỗ cho nhau (x khoảng 23,0 và 31,5) | đổi ID (LBL) |
+| seq04 track 5, `size_plausible` | dài 9,50 m cố định cả 20 frame | kích thước sai (LBL), nên xem ảnh để loại trừ xe dài |
+| seq04 track 90, `no_support` | 0 điểm LiDAR ở các frame 4, 8, 11; chỉ tồn tại frame 4–11 | box ma (LBL/MDL) |
