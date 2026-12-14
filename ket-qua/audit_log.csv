@@ -1,0 +1,10 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,17,5,cam03,AI,calib_step 1.10 deg,Hộp cuboid của các xe đỗ trên cam03 cùng lệch sang trái so với thân xe
+sequence_01,13,3,cam01,AI,size_drift 25% vs first frames,"Hộp track 3 dài hơn thân xe, thò ra một đầu; các xe khác khớp"
+sequence_03,4,10,cam05,AI,moving_only moving-static 9.7 px,"Hộp xe chạy (track 10) lệch khỏi thân xe, xe đỗ vẫn khớp"
+sequence_03,7,2,cam01,AI,yaw_flip heading jump > threshold,Ảnh không phân biệt được đầu/đuôi hộp; xác nhận dựa trên yaw xe đỗ đổi 180 độ trong labels
+sequence_03,11,4,cam05,AI,implied_speed 84 m/s,"Track 4 và 6 bị che, ảnh không phân biệt ID; xác nhận dựa trên hai track đổi chỗ khoảng 8,4 m trong 0,1 s"
+sequence_04,8,5,cam01,AI,size_plausible l=9.50 w=1.77 h=1.50,"Xe track 5 bị che nên ảnh không đo được dài; điểm LiDAR chỉ trải 4,77 m trong hộp 9,50 m"
+sequence_04,4,90,cam01,AI,no_support < 10 pts,"Trong hộp track 90 chỉ có mặt đường, không có xe"
+sequence_04,8,5,cam03,AI,size_plausible l=9.50 w=1.77 h=1.50,"Cam03 cũng bị che, không đo được chiều dài"
+sequence_05,14,1,cam01,AI,calib_step 0.75 deg,"Hộp cuboid trên cam01 cùng lệch sang trái so với thân xe, kể cả xe đỗ"
