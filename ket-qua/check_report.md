@@ -10,6 +10,13 @@
 | no_support | 04 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI |
 | yaw_flip | 03 | 1 | 1 | 1 | 0 | 1/1 | người xem: AI; dựa trên labels, ảnh không phân biệt |
 
+### Sequence 05 (hold-out, chạy một lần với ngưỡng tại tag `lock-d27`)
+
+| Luật | Cờ báo | Đã xem | Đúng | Sai | Precision (đúng/đã xem) | Ghi chú |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| calib_step | 1 | 1 | 1 | 0 | 1/1 | cam01 frame 12–19, 0,75 độ; người xem: AI |
+| implied_speed | 2 | 2 | 2 | 0 | 2/2 | track 3 và 8 đổi chỗ ở frame 15; dựa trên labels |
+
 Sequence sạch (nếu có) và ngưỡng đã chỉnh vì nó: seq02 không có cờ nào với ngưỡng đề xuất; chưa chỉnh ngưỡng, nhóm cần xem lại có quá lỏng không.
 
 Phân biệt đồng bộ và calibration (trung vị px, từ script, chưa xác nhận bằng ảnh):

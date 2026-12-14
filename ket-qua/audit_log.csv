@@ -7,3 +7,4 @@ sequence_03,11,4,cam05,AI,implied_speed 84 m/s,"Track 4 và 6 bị che, ảnh kh
 sequence_04,8,5,cam01,AI,size_plausible l=9.50 w=1.77 h=1.50,"Xe track 5 bị che nên ảnh không đo được dài; điểm LiDAR chỉ trải 4,77 m trong hộp 9,50 m"
 sequence_04,4,90,cam01,AI,no_support < 10 pts,"Trong hộp track 90 chỉ có mặt đường, không có xe"
 sequence_04,8,5,cam03,AI,size_plausible l=9.50 w=1.77 h=1.50,"Cam03 cũng bị che, không đo được chiều dài"
+sequence_05,14,1,cam01,AI,calib_step 0.75 deg,"Hộp cuboid trên cam01 cùng lệch sang trái so với thân xe, kể cả xe đỗ"

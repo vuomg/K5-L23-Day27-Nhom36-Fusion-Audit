@@ -10,11 +10,15 @@
 
 - Bảng ngưỡng đã khóa tại tag `lock-d27`: xem `ket-qua/thresholds.yaml`
 - Bảng đúng/sai bộ kiểm tra và tách calibration vs đồng bộ: xem `ket-qua/check_report.md`
-- Quỹ lượt mở ảnh đã dùng: `8 / 30` lượt (người xem: AI) (chi tiết trong `ket-qua/audit_log.csv`)
+- Quỹ lượt mở ảnh đã dùng: `9 / 30` lượt (người xem: AI) (chi tiết trong `ket-qua/audit_log.csv`)
 
 ## 3. Kết quả sequence kiểm tra (sequence 05)
 
-Chưa chạy: chờ gắn tag `lock-d27` và nhận dữ liệu từ coach.
+Chạy một lần với ngưỡng đã khóa: 3 cờ, cả 3 được xác nhận.
+
+- cam01 từ frame 12: lệch calibration (0,75 độ), Rework SNS.
+- Track 3 và 8 đổi ID ở frame 15, Rework LBL.
+- cam03, cam05: không có cờ, chưa Release vì chưa mở ảnh.
 
 ## 4. Quyết định bàn giao và điều kiện
 

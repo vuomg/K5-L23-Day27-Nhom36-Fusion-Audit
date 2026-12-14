@@ -12,6 +12,8 @@ BẢN NHÁP từ số liệu script (AI hỗ trợ), ảnh do AI mở (8 lượt
 | 03 | track 4 và 6, frame 11–12 | Rework | implied_speed 84 m/s, cả hai cùng frame | LBL. Đổi lại ID từ frame 12 |
 | 04 | track 5, frame 0–19 | Rework | dài 9,50 m, ngoài khoảng 3–6 m | LBL. Sửa chiều dài theo điểm LiDAR (trải 4,77 m) |
 | 04 | track 90, frame 4–11 | Rework | dưới 10 điểm LiDAR trong box | LBL hoặc MDL. Xóa track 90 |
+| 05 | cam01 từ frame 12 | Rework | calib_step 0,75 độ; frame 7–19 xe đỗ 12,1 px, xe chạy 11,0 px (frame 0–6: 1,9 và 1,7) | SNS. Hiệu chỉnh rồi đo lại dưới 0,5 độ |
+| 05 | track 3 và 8, frame 14–15 | Rework | implied_speed 95 và 91 m/s; hai track đổi chỗ | LBL. Đổi lại ID từ frame 15 |
 
 Mã nguyên nhân: `LBL` (người gán nhãn; box ma chấp nhận cả `MDL`), `MDL` (mô hình tiền gán nhãn / box ma), `SNS` (cảm biến/calib; đồng bộ chấp nhận cả `PRC`), `PRC` (quy trình/xử lý dữ liệu; đồng bộ chấp nhận cả `SNS`).
 Hold: ghi rõ cần kiểm gì thêm.

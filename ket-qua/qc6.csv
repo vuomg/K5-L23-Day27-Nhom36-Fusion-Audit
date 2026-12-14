@@ -11,3 +11,6 @@ sequence_03,cam05,,co,1,0,SNS,Rework,"Frame 0-9: kiểm lại timestamp camera-L
 sequence_04,cam01,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
 sequence_04,cam03,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
 sequence_04,cam05,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_05,cam01,12,khong,1,0,SNS,Rework,"Từ frame 12: hiệu chỉnh lại ngoại tham số, đo lại dưới 0.5 độ"
+sequence_05,cam03,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_05,cam05,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
