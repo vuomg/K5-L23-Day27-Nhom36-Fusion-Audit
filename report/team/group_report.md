@@ -3,7 +3,7 @@
 ## 1. Thông tin nhóm
 
 - Tên nhóm: Nhom36
-- Nhánh thực hiện: A / B / C
+- Nhánh thực hiện: A
 - Danh sách thành viên, MSSV và phân công vai: xem [TEAM.md](../../TEAM.md)
 
 ## 2. Tóm tắt ngưỡng và kết quả kiểm định

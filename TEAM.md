@@ -4,7 +4,7 @@
 
 - Tên nhóm (mã nhóm): Nhom36
 - Lớp / Level: K5 · L23
-- Nhánh thực hiện: A / B / C
+- Nhánh thực hiện: A
 - Repo nhóm: `K5-L23-Day27-Nhom36-Fusion-Audit`
 
 ## Thành viên

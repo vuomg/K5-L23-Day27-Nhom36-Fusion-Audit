@@ -6,7 +6,7 @@ File phụ trách: `ket-qua/qc6.csv`, `ket-qua/decision.md`.
 
 - Họ tên: Nguyễn Tuấn Dũng
 - MSSV: 2A202603345
-- Email: không cung cấp
+- Email: dungn201100@gmail.com
 - Bí danh & vai trò trong nhóm: P4 · Trưởng QC
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
@@ -18,7 +18,7 @@ File phụ trách: `ket-qua/qc6.csv`, `ket-qua/decision.md`.
 
 ## 3. Bằng chứng
 
-- Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): ...
+- Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): được phân công `ket-qua/qc6.csv`, `ket-qua/decision.md`.
 
 ## 4. Exit ticket (3 câu)
 

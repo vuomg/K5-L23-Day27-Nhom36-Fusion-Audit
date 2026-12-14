@@ -6,7 +6,7 @@ File phụ trách: `ket-qua/audit_log.csv`, `ket-qua/check_report.md`.
 
 - Họ tên: Nguyễn Thái Dương
 - MSSV: 2A202603207
-- Email: không cung cấp
+- Email: duongbo0603@gmail.com
 - Bí danh & vai trò trong nhóm: P3 · Trưởng nhật ký
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
@@ -18,7 +18,7 @@ File phụ trách: `ket-qua/audit_log.csv`, `ket-qua/check_report.md`.
 
 ## 3. Bằng chứng
 
-- Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): ...
+- Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): được phân công `ket-qua/audit_log.csv`, `ket-qua/check_report.md`.
 
 ## 4. Exit ticket (3 câu)
 

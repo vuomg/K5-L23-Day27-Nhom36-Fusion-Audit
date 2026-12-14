@@ -6,7 +6,7 @@ File phụ trách: `TEAM.md`, `PHAN_CONG.md`, `ket-qua/present.pdf`, `report/tea
 
 - Họ tên: Trần Khánh Chi
 - MSSV: 2A202603338
-- Email: không cung cấp
+- Email: Trankhanhchii20@gmail.com
 - Bí danh & vai trò trong nhóm: P5 · Điều phối
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
@@ -18,7 +18,7 @@ File phụ trách: `TEAM.md`, `PHAN_CONG.md`, `ket-qua/present.pdf`, `report/tea
 
 ## 3. Bằng chứng
 
-- Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): ...
+- Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): được phân công `TEAM.md`, `PHAN_CONG.md`, `ket-qua/present.pdf`, `report/team/group_report.md`.
 
 ## 4. Exit ticket (3 câu)
 

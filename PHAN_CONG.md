@@ -41,9 +41,9 @@ T1–T5 đã có kết quả; ảnh xác nhận cờ do **AI** mở. Phần còn
 
 | File | Hiện trạng | Việc cần làm |
 | --- | --- | --- |
-| `TEAM.md` | Còn thiếu nhánh A/B/C | Chọn nhánh, soát nhận xét T1 |
-| `ket-qua/present.pdf` | Bản nháp đủ 5 slide | Soát lại, sửa rồi xuất lại |
-| `report/team/group_report.md` | Đã điền kết quả | Chọn nhánh, soát lại |
+| `TEAM.md` | Đã điền, nhánh A | Soát nhận xét T1 |
+| `ket-qua/present.pdf` | Đủ 5 slide | Soát lại, sửa rồi xuất lại |
+| `report/team/group_report.md` | Đã điền, nhánh A | Soát lại |
 | `report/team/2A202603338_TranKhanhChi.md` | **Còn trống** | Tự điền đóng góp và đủ 3 câu Exit ticket |
 
 ## Thứ tự làm
