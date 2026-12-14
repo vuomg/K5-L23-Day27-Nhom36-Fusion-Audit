@@ -1,1 +1,13 @@
 seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
+sequence_01,cam01,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_01,cam03,8,khong,,,SNS,Hold,"Từ frame 8: hiệu chỉnh lại ngoại tham số, đo lại dưới 0.5 độ; cần xác nhận ảnh"
+sequence_01,cam05,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_02,cam01,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_02,cam03,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_02,cam05,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_03,cam01,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_03,cam03,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_03,cam05,,co,,,SNS,Hold,"Frame 0-9: kiểm lại timestamp camera-LiDAR, xe chạy lệch không quá xe đỗ 6 px; cần xác nhận ảnh"
+sequence_04,cam01,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_04,cam03,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
+sequence_04,cam05,,chua_kiem,,,,Hold,Số đo trong ngưỡng; mở ít nhất 1 lượt ảnh xác nhận rồi mới Release
